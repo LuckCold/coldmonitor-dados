@@ -1,0 +1,10 @@
+{
+  "formato": 1,
+  "meta": {
+    "pt": "certificado digital (instalador assinado, menos aviso do Windows)",
+    "en": "code signing certificate (signed installer, fewer Windows warnings)",
+    "es": "certificado de firma de código (instalador firmado, menos avisos de Windows)"
+  },
+  "objetivo": 1500,
+  "arrecadado": 0
+}

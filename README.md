@@ -11,3 +11,9 @@ com hash conferido e mais nova que a que já tem.
 
 Os índices são aproximações compiladas de análises públicas: servem para comparar
 peças, não para prever FPS exato.
+
+## Meta do Apoiar
+
+- `apoio.json` – meta mostrada como barra na janela **Apoiar** do ColdMonitor:
+  texto da meta em pt/en/es, `objetivo` e `arrecadado` (em R$; o app mostra só a porcentagem).
+  Para atualizar, edite `arrecadado` e faça commit. O app relê no máximo a cada 6 h.
